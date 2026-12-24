@@ -17,15 +17,15 @@ body{min-width:320px;min-height:100vh;min-height:100svh;margin:0;overflow-x:hidd
 .dust-layer{position:absolute;top:0;left:0;right:0;height:520px;z-index:0;overflow:hidden;pointer-events:none}
 .mote{position:absolute;top:-16px;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(255,236,198,.95),rgba(216,178,110,.55) 42%,rgba(198,158,88,0) 70%);box-shadow:0 0 9px rgba(206,168,102,.36);opacity:0;animation:drift var(--duration) linear var(--delay) infinite;will-change:transform,opacity}
 @keyframes drift{0%{transform:translate3d(0,-24px,0) scale(.8);opacity:0}14%{opacity:var(--o)}82%{opacity:var(--o)}100%{transform:translate3d(var(--dx,10px),520px,0) scale(1.06);opacity:0}}
-.page{position:relative;z-index:1;width:min(100%,480px);margin:0 auto;padding:38px 16px 42px}
-.profile{text-align:center;margin:0 auto 28px}
-.portrait-frame{position:relative;display:grid;place-items:center;width:min(76%,238px);aspect-ratio:1/1;margin:0 auto;overflow:hidden;border:1px solid rgba(219,190,131,.42);border-radius:50%;background:radial-gradient(circle at 50% 40%,#111519 0%,#0a0d11 78%);box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.page{position:relative;z-index:1;width:min(100%,480px);margin:0 auto;padding:34px 16px 40px}
+.profile{text-align:center;margin:0 auto 24px}
+.portrait-frame{position:relative;display:grid;place-items:center;width:min(58%,190px);aspect-ratio:1/1;margin:0 auto;overflow:hidden;border:1px solid rgba(219,190,131,.42);border-radius:50%;background:radial-gradient(circle at 50% 40%,#111519 0%,#0a0d11 78%);box-shadow:0 18px 44px rgba(0,0,0,.45)}
 .portrait{display:block;width:84%;height:auto;max-width:84%;object-fit:contain;-webkit-mask-image:radial-gradient(circle at 50% 48%,#000 62%,rgba(0,0,0,.62) 86%,transparent 100%);mask-image:radial-gradient(circle at 50% 48%,#000 62%,rgba(0,0,0,.62) 86%,transparent 100%)}
-h1{margin:19px 0 6px;color:#faf9f6;font-family:'Cormorant','Cairo',Georgia,serif;font-size:39px;font-weight:600;line-height:1.1;letter-spacing:.012em}
-.bio{max-width:28ch;margin:0 auto;color:#c5c2bb;font-size:16px;font-weight:500;line-height:1.85}
-.bio span{display:block}
-.contact{margin-top:26px}
-.contact h2{margin:0 2px 13px;color:#a9aba9;font-size:14px;font-weight:700;line-height:1.5;letter-spacing:.01em}
+h1{margin:17px 0 6px;color:#faf9f6;font-family:'Cormorant','Cairo',Georgia,serif;font-size:34px;font-weight:600;line-height:1.12;letter-spacing:.014em}
+.bio{max-width:none;margin:0 auto;padding:0 2px;color:#c5c2bb;font-size:13px;font-weight:500;line-height:1.7;letter-spacing:-.005em;white-space:nowrap}
+
+.contact{margin-top:24px}
+.contact h2{margin:0 2px 11px;color:#a9aba9;font-size:13.5px;font-weight:700;line-height:1.5;letter-spacing:.01em}
 .contact-list{display:grid;gap:10px}
 .contact-row{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) 16px;gap:13px;align-items:center;min-height:70px;padding:13px 15px;border:1px solid rgba(245,239,226,.085);border-radius:20px;background:linear-gradient(180deg,rgba(22,26,32,.92) 0%,rgba(14,17,21,.95) 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.035);color:var(--text);text-decoration:none;transition:border-color .2s ease,background .2s ease,transform .16s ease}
 .contact-row:hover{border-color:rgba(219,190,131,.28);background:linear-gradient(180deg,rgba(27,32,39,.95) 0%,rgba(17,21,26,.96) 100%)}
@@ -47,7 +47,7 @@ h1{margin:19px 0 6px;color:#faf9f6;font-family:'Cormorant','Cairo',Georgia,serif
 .row-outbound{display:grid;place-items:center;color:#7f858a;opacity:.62;transition:opacity .2s ease,transform .2s ease}
 .contact-row:hover .row-outbound{opacity:.9;transform:translate(1px,-1px)}
 .row-outbound svg{width:16px;height:16px;stroke-width:1.8}
-@media(min-width:700px){.page{padding-top:52px;padding-bottom:58px}.profile{margin-bottom:32px}.portrait-frame{width:262px}.portrait{width:84%;height:auto}h1{font-size:42px}.contact-row{min-height:72px}}
+@media(min-width:700px){.page{padding-top:46px;padding-bottom:54px}.profile{margin-bottom:32px}.portrait-frame{width:204px}.portrait{width:84%;height:auto}h1{font-size:36px}.bio{font-size:14px}.contact-row{min-height:72px}}
 @media(max-width:360px){.page{padding-right:13px;padding-left:13px}.contact-row{gap:11px;padding-right:12px;padding-left:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mote{animation:none;display:none}.contact-row{transition:none}}
 </style>
@@ -74,7 +74,7 @@ h1{margin:19px 0 6px;color:#faf9f6;font-family:'Cormorant','Cairo',Georgia,serif
   <section class="profile" aria-label="Adham Hamdy">
     <div class="portrait-frame"><img class="portrait" src="profile-portrait.jpg" alt="Adham Hamdy" width="124" height="124" fetchpriority="high"></div>
     <h1 lang="en" dir="ltr">Adham Hamdy</h1>
-    <p class="bio"><span>ليست هناك منافسة،</span><span>أنا أرى نفسي فقط.</span></p>
+    <p class="bio">ليست هناك منافسة، أنا أرى نفسي فقط.</p>
   </section>
   <section class="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">التواصل</h2>
